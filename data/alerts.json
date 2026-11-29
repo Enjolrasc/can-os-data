@@ -3201,7 +3201,7 @@
  },
  {
   "gun_tarihi": "2026-11-29",
-  "zaman": "29.11.2026 04:55",
+  "zaman": "29.11.2026 14:40",
   "grup": "emtia",
   "sembol": "CL=F",
   "ad": "WTI petrol",
@@ -3211,7 +3211,7 @@
  },
  {
   "gun_tarihi": "2026-11-29",
-  "zaman": "29.11.2026 04:55",
+  "zaman": "29.11.2026 14:40",
   "grup": "emtia",
   "sembol": "SB=F",
   "ad": "Şeker",
@@ -3221,7 +3221,7 @@
  },
  {
   "gun_tarihi": "2026-11-29",
-  "zaman": "29.11.2026 04:55",
+  "zaman": "29.11.2026 14:40",
   "grup": "endeks",
   "sembol": "^IXIC",
   "ad": "Nasdaq Composite",
@@ -3231,7 +3231,7 @@
  },
  {
   "gun_tarihi": "2026-11-29",
-  "zaman": "29.11.2026 04:55",
+  "zaman": "29.11.2026 14:40",
   "grup": "endeks",
   "sembol": "^NDX",
   "ad": "Nasdaq-100",
@@ -3241,7 +3241,7 @@
  },
  {
   "gun_tarihi": "2026-11-29",
-  "zaman": "29.11.2026 04:55",
+  "zaman": "29.11.2026 14:40",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
