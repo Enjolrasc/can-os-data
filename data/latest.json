@@ -1,6 +1,6 @@
 {
- "guncelleme": "01.12.2026 12:46 (TSİ)",
- "guncelleme_iso": "2026-12-01T12:46:45+03:00",
+ "guncelleme": "01.12.2026 13:04 (TSİ)",
+ "guncelleme_iso": "2026-12-01T13:04:58+03:00",
  "kaynaklar": {
   "ecb": 6,
   "ecb-hesap": 1,
@@ -18,19 +18,12 @@
   "vekil:SOYB": 1,
   "vekil:CANE": 1,
   "vekil:SPY": 1,
-  "nasdaq": 179,
+  "nasdaq": 185,
   "vekil:IWM": 1,
   "vekil:DIA": 1,
   "vekil:VIXY": 1
  },
- "basarisiz": {
-  "PAVE": "nasdaq: The read operation timed out | stooq: boş veri",
-  "GRID": "nasdaq: The read operation timed out | stooq: boş veri",
-  "DRIV": "nasdaq: The read operation timed out | stooq: boş veri",
-  "XLB": "nasdaq: The read operation timed out | stooq: boş veri",
-  "XLV": "nasdaq: The read operation timed out | stooq: boş veri",
-  "VHT": "nasdaq: The read operation timed out | stooq: boş veri"
- },
+ "basarisiz": {},
  "doviz_capraz_kontrol": {
   "USDTRY=X": {
    "ecb": 50.812,
@@ -73,7 +66,7 @@
     "dip52": 42.414,
     "zirveye": 0.0,
     "para": "TRY",
-    "zaman": "01.12.2026 12:46",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "Dolar / TL"
    },
@@ -90,7 +83,7 @@
     "dip52": 49.2601,
     "zirveye": -2.0,
     "para": "TRY",
-    "zaman": "01.12.2026 12:46",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "Euro / TL"
    },
@@ -107,7 +100,7 @@
     "dip52": 56.003,
     "zirveye": -1.82,
     "para": "TRY",
-    "zaman": "01.12.2026 12:46",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "Sterlin / TL"
    },
@@ -124,7 +117,7 @@
     "dip52": 52.707,
     "zirveye": -1.41,
     "para": "TRY",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "İsviçre frangı / TL"
    },
@@ -141,7 +134,7 @@
     "dip52": 0.27168,
     "zirveye": -0.15,
     "para": "TRY",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "Japon yeni / TL"
    },
@@ -158,7 +151,7 @@
     "dip52": 1.0894,
     "zirveye": -9.02,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb",
     "ad": "Euro / Dolar"
    },
@@ -175,7 +168,7 @@
     "dip52": 96.203198,
     "zirveye": 0.0,
     "para": null,
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "ecb-hesap",
     "ad": "Dolar endeksi (DXY)"
    }
@@ -194,7 +187,7 @@
     "dip52": 322.87,
     "zirveye": -33.02,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:GLD",
     "ad": "Altın (ons $)"
    },
@@ -211,7 +204,7 @@
     "dip52": 36.84,
     "zirveye": -63.26,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:SLV",
     "ad": "Gümüş (ons $)"
    },
@@ -228,7 +221,7 @@
     "dip52": 11.52,
     "zirveye": -52.94,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:PPLT",
     "ad": "Platin (ons $)"
    },
@@ -245,7 +238,7 @@
     "dip52": 15.46,
     "zirveye": -56.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:PALL",
     "ad": "Paladyum (ons $)"
    },
@@ -262,7 +255,7 @@
     "dip52": 27.2,
     "zirveye": -16.8,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:BNO",
     "ad": "Brent petrol"
    },
@@ -279,24 +272,24 @@
     "dip52": 66.17,
     "zirveye": -18.92,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:USO",
     "ad": "WTI petrol"
    },
    "HO=F": {
-    "fiyat": 3.6349,
-    "gun": 1.22,
-    "hafta": -0.63,
-    "ay1": -20.64,
-    "ay3": -22.74,
-    "ay6": -5.06,
-    "ybb": 70.02,
-    "yil1": 56.69,
+    "fiyat": 3.6198,
+    "gun": 0.8,
+    "hafta": -1.04,
+    "ay1": -20.97,
+    "ay3": -23.06,
+    "ay6": -5.46,
+    "ybb": 69.32,
+    "yil1": 56.04,
     "zirve52": 5.1919,
     "dip52": 2.0469,
-    "zirveye": -29.99,
+    "zirveye": -30.28,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Dizel (ULSD)"
    },
@@ -313,7 +306,7 @@
     "dip52": 9.0,
     "zirveye": -43.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:UNG",
     "ad": "Doğalgaz (ABD)"
    },
@@ -330,41 +323,41 @@
     "dip52": 26.55,
     "zirveye": -17.43,
     "para": "EUR",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Doğalgaz (TTF)"
    },
    "HG=F": {
-    "fiyat": 32.98,
-    "gun": -0.84,
-    "hafta": 0.18,
-    "ay1": -15.41,
-    "ay3": -16.86,
-    "ay6": -15.13,
-    "ybb": -5.66,
-    "yil1": 2.17,
+    "fiyat": 33.6922,
+    "gun": 1.3,
+    "hafta": 2.35,
+    "ay1": -13.59,
+    "ay3": -15.07,
+    "ay6": -13.3,
+    "ybb": -3.63,
+    "yil1": 4.37,
     "zirve52": 41.43,
     "dip52": 32.14,
-    "zirveye": -20.4,
+    "zirveye": -18.68,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:CPER",
     "ad": "Bakır (libre $)"
    },
    "ALI=F": {
-    "fiyat": 2790.75,
-    "gun": 0.01,
-    "hafta": 0.93,
-    "ay1": -11.8,
-    "ay3": -18.68,
-    "ay6": -25.03,
-    "ybb": -6.0,
-    "yil1": -1.92,
+    "fiyat": 2794.5,
+    "gun": 0.14,
+    "hafta": 1.07,
+    "ay1": -11.68,
+    "ay3": -18.57,
+    "ay6": -24.93,
+    "ybb": -5.88,
+    "yil1": -1.79,
     "zirve52": 3795,
     "dip52": 2726.5,
-    "zirveye": -26.46,
+    "zirveye": -26.36,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Alüminyum"
    },
@@ -381,7 +374,7 @@
     "dip52": 19.88,
     "zirveye": -23.61,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:WEAT",
     "ad": "Buğday"
    },
@@ -398,7 +391,7 @@
     "dip52": 16.47,
     "zirveye": -14.93,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:CORN",
     "ad": "Mısır"
    },
@@ -415,41 +408,41 @@
     "dip52": 21.71,
     "zirveye": -6.41,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "vekil:SOYB",
     "ad": "Soya"
    },
    "KC=F": {
-    "fiyat": 268.25,
-    "gun": 0.02,
-    "hafta": 0.56,
-    "ay1": -6.86,
-    "ay3": -12.64,
-    "ay6": 6.13,
-    "ybb": -23.01,
-    "yil1": -28.75,
+    "fiyat": 267.35,
+    "gun": -0.32,
+    "hafta": 0.22,
+    "ay1": -7.17,
+    "ay3": -12.93,
+    "ay6": 5.78,
+    "ybb": -23.26,
+    "yil1": -28.99,
     "zirve52": 383.85,
     "dip52": 242.7,
-    "zirveye": -30.12,
+    "zirveye": -30.35,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Kahve"
    },
    "CC=F": {
-    "fiyat": 5193,
-    "gun": -5.56,
-    "hafta": -2.35,
-    "ay1": -4.45,
-    "ay3": -22.99,
-    "ay6": 27.03,
-    "ybb": -13.06,
-    "yil1": -0.13,
+    "fiyat": 5170,
+    "gun": -0.44,
+    "hafta": -2.49,
+    "ay1": -4.88,
+    "ay3": -20.71,
+    "ay6": 28.74,
+    "ybb": -13.44,
+    "yil1": -6,
     "zirve52": 6821,
     "dip52": 2846,
-    "zirveye": -23.87,
+    "zirveye": -24.2,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Kakao"
    },
@@ -466,24 +459,24 @@
     "dip52": 9.02,
     "zirveye": -9.54,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "vekil:CANE",
     "ad": "Şeker"
    },
    "CT=F": {
-    "fiyat": 85.83,
-    "gun": 1.12,
-    "hafta": 5.58,
-    "ay1": 9.38,
-    "ay3": -6.25,
-    "ay6": 12.05,
-    "ybb": 33.53,
-    "yil1": 32.66,
+    "fiyat": 85.64,
+    "gun": 0.9,
+    "hafta": 5.35,
+    "ay1": 9.14,
+    "ay3": -6.46,
+    "ay6": 11.8,
+    "ybb": 33.23,
+    "yil1": 32.36,
     "zirve52": 93.74,
     "dip52": 60.9,
-    "zirveye": -8.44,
+    "zirveye": -8.64,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:05",
     "kaynak": "tradingview",
     "ad": "Pamuk"
    }
@@ -502,7 +495,7 @@
     "dip52": 631.97,
     "zirveye": -6.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "vekil:SPY",
     "ad": "S&P 500"
    },
@@ -519,7 +512,7 @@
     "dip52": 20794.64,
     "zirveye": -11.31,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Nasdaq Composite"
    },
@@ -536,7 +529,7 @@
     "dip52": 22953.38,
     "zirveye": -13.32,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Nasdaq-100"
    },
@@ -553,7 +546,7 @@
     "dip52": 239.61,
     "zirveye": -10.39,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "vekil:IWM",
     "ad": "Russell 2000"
    },
@@ -570,7 +563,7 @@
     "dip52": 451.39,
     "zirveye": -6.58,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "vekil:DIA",
     "ad": "Dow Jones"
    },
@@ -587,7 +580,7 @@
     "dip52": 16.02,
     "zirveye": -46.98,
     "para": "USD",
-    "zaman": "01.12.2026 12:47",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "vekil:VIXY",
     "ad": "VIX (korku endeksi)"
    }
@@ -606,7 +599,7 @@
     "dip52": 12.48,
     "zirveye": -54.46,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "SoFi Technologies"
    },
@@ -623,7 +616,7 @@
     "dip52": 3.25,
     "zirveye": -83.68,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "NuScale Power"
    },
@@ -640,7 +633,7 @@
     "dip52": 138.04,
     "zirveye": -0.18,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Procter & Gamble"
    },
@@ -657,7 +650,7 @@
     "dip52": 134.02,
     "zirveye": -33.65,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Southern Copper"
    },
@@ -674,7 +667,7 @@
     "dip52": 225.52,
     "zirveye": -43.1,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Micron"
    },
@@ -691,7 +684,7 @@
     "dip52": 146.54,
     "zirveye": -23.82,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "T-Mobile US"
    },
@@ -708,7 +701,7 @@
     "dip52": 144.91,
     "zirveye": -31.77,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Booking Holdings"
    },
@@ -725,7 +718,7 @@
     "dip52": 63.47,
     "zirveye": -28.89,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Uber"
    },
@@ -742,7 +735,7 @@
     "dip52": 228.5,
     "zirveye": -44.26,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "AppLovin"
    },
@@ -759,7 +752,7 @@
     "dip52": 8.52,
     "zirveye": -30.92,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Super Group"
    },
@@ -776,7 +769,7 @@
     "dip52": 125.53,
     "zirveye": -36.24,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Nvidia"
    },
@@ -793,7 +786,7 @@
     "dip52": 291.53,
     "zirveye": -32.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Broadcom"
    },
@@ -810,43 +803,43 @@
     "dip52": 79.2,
     "zirveye": -26.55,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "CRH"
    },
    "ORCL": {
-    "fiyat": 110.44,
-    "gun": 3.09,
-    "hafta": 9.14,
-    "ay1": -15.48,
-    "ay3": -26.79,
+    "fiyat": 110.428,
+    "gun": 3.08,
+    "hafta": 9.13,
+    "ay1": -15.49,
+    "ay3": -26.8,
     "ay6": -51.09,
     "ybb": -43.34,
-    "yil1": -45.31,
+    "yil1": -45.32,
     "zirve52": 248.15,
     "dip52": 101.19,
-    "zirveye": -55.49,
+    "zirveye": -55.5,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "Oracle"
    }
   },
   "ulke_etf": {
    "EWY": {
-    "fiyat": 144.75,
-    "gun": 6.54,
-    "hafta": 17.43,
-    "ay1": -5.32,
-    "ay3": -19.67,
-    "ay6": -29.67,
-    "ybb": 48.89,
-    "yil1": 59.29,
+    "fiyat": 144.58,
+    "gun": 6.42,
+    "hafta": 17.3,
+    "ay1": -5.44,
+    "ay3": -19.77,
+    "ay6": -29.76,
+    "ybb": 48.71,
+    "yil1": 59.11,
     "zirve52": 219.2,
     "dip52": 88.58,
-    "zirveye": -33.96,
+    "zirveye": -34.04,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWY"
    },
@@ -863,7 +856,7 @@
     "dip52": 64.57,
     "zirveye": -19.6,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EPU"
    },
@@ -880,24 +873,24 @@
     "dip52": 51.57,
     "zirveye": -9.33,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWP"
    },
    "GREK": {
-    "fiyat": 76.76,
-    "gun": 0.14,
-    "hafta": 0.92,
-    "ay1": -3.2,
-    "ay3": -9.97,
-    "ay6": 3.23,
-    "ybb": 16.46,
-    "yil1": 17.51,
+    "fiyat": 76.83,
+    "gun": 0.23,
+    "hafta": 1.01,
+    "ay1": -3.11,
+    "ay3": -9.89,
+    "ay6": 3.32,
+    "ybb": 16.57,
+    "yil1": 17.62,
     "zirve52": 87.51,
     "dip52": 60.74,
-    "zirveye": -12.28,
+    "zirveye": -12.2,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "GREK"
    },
@@ -914,7 +907,7 @@
     "dip52": 56.26,
     "zirveye": -25.56,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EZA"
    },
@@ -931,7 +924,7 @@
     "dip52": 33.06,
     "zirveye": -14.95,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWO"
    },
@@ -948,7 +941,7 @@
     "dip52": 21.54,
     "zirveye": -14.08,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "VNAM"
    },
@@ -965,7 +958,7 @@
     "dip52": 33.3,
     "zirveye": -25.94,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "ECH"
    },
@@ -982,7 +975,7 @@
     "dip52": 33.44,
     "zirveye": -10.5,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EPOL"
    },
@@ -999,7 +992,7 @@
     "dip52": 35.32,
     "zirveye": -16.87,
     "para": "USD",
-    "zaman": "01.12.2026 12:48",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "COLO"
    },
@@ -1016,7 +1009,7 @@
     "dip52": 101.51,
     "zirveye": -20.29,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EIS"
    },
@@ -1033,7 +1026,7 @@
     "dip52": 50.7,
     "zirveye": -12.51,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWI"
    },
@@ -1050,7 +1043,7 @@
     "dip52": 67.45,
     "zirveye": -9.55,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWW"
    },
@@ -1067,7 +1060,7 @@
     "dip52": 45.5266,
     "zirveye": -17.41,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EFNL"
    },
@@ -1084,7 +1077,7 @@
     "dip52": 28.54,
     "zirveye": -23.55,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:06",
     "kaynak": "nasdaq",
     "ad": "EWZ"
    },
@@ -1101,7 +1094,7 @@
     "dip52": 46.02,
     "zirveye": -25.69,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "MCHI"
    },
@@ -1118,7 +1111,7 @@
     "dip52": 20.92,
     "zirveye": -8.9,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWH"
    },
@@ -1135,7 +1128,7 @@
     "dip52": 23.23,
     "zirveye": -5.42,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWK"
    },
@@ -1152,7 +1145,7 @@
     "dip52": 52.14,
     "zirveye": -7.99,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWC"
    },
@@ -1169,24 +1162,24 @@
     "dip52": 55.33,
     "zirveye": -15.12,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWN"
    },
    "EWG": {
-    "fiyat": 40.22,
-    "gun": -0.74,
-    "hafta": 2.68,
-    "ay1": -3.96,
-    "ay3": -9.8,
-    "ay6": -7.39,
-    "ybb": -5.36,
-    "yil1": -1.71,
+    "fiyat": 41.279,
+    "gun": 1.87,
+    "hafta": 5.38,
+    "ay1": -1.44,
+    "ay3": -7.43,
+    "ay6": -4.95,
+    "ybb": -2.87,
+    "yil1": 0.88,
     "zirve52": 44.59,
     "dip52": 38.08,
-    "zirveye": -9.8,
+    "zirveye": -7.43,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWG"
    },
@@ -1203,7 +1196,7 @@
     "dip52": 46.79,
     "zirveye": -6.54,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWD"
    },
@@ -1220,7 +1213,7 @@
     "dip52": 42.73,
     "zirveye": -5.57,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWU"
    },
@@ -1237,7 +1230,7 @@
     "dip52": 56.31,
     "zirveye": -4.6,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWL"
    },
@@ -1254,7 +1247,7 @@
     "dip52": 60.03,
     "zirveye": -22.98,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWT"
    },
@@ -1271,7 +1264,7 @@
     "dip52": 26.71,
     "zirveye": -17.91,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWS"
    },
@@ -1288,7 +1281,7 @@
     "dip52": 66.098,
     "zirveye": -6.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EIRL"
    },
@@ -1305,7 +1298,7 @@
     "dip52": 79.74,
     "zirveye": -9.46,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWJ"
    },
@@ -1322,7 +1315,7 @@
     "dip52": 40.88,
     "zirveye": -12.55,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWQ"
    },
@@ -1339,7 +1332,7 @@
     "dip52": 27.5353,
     "zirveye": -9.5,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "ENOR"
    },
@@ -1356,7 +1349,7 @@
     "dip52": 580.93,
     "zirveye": -6.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "VOO"
    },
@@ -1373,7 +1366,7 @@
     "dip52": 25.19,
     "zirveye": -12.98,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWM"
    },
@@ -1390,7 +1383,7 @@
     "dip52": 34.32,
     "zirveye": -11.99,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "KWT"
    },
@@ -1407,7 +1400,7 @@
     "dip52": 17.45,
     "zirveye": 0.0,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "UAE"
    },
@@ -1424,7 +1417,7 @@
     "dip52": 99.01,
     "zirveye": -8.93,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EDEN"
    },
@@ -1441,7 +1434,7 @@
     "dip52": 64.56,
     "zirveye": -30.85,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "ARGT"
    },
@@ -1458,7 +1451,7 @@
     "dip52": 15.1811,
     "zirveye": -10.36,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "QAT"
    },
@@ -1475,7 +1468,7 @@
     "dip52": 25.58,
     "zirveye": -8.25,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EWA"
    },
@@ -1492,7 +1485,7 @@
     "dip52": 20.53,
     "zirveye": -23.39,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EPHE"
    },
@@ -1509,7 +1502,7 @@
     "dip52": 45.42,
     "zirveye": -2.13,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "INDA"
    },
@@ -1526,7 +1519,7 @@
     "dip52": 29.075,
     "zirveye": -32.97,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "TUR"
    },
@@ -1543,7 +1536,7 @@
     "dip52": 9.61,
     "zirveye": -43.76,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "EIDO"
    },
@@ -1560,7 +1553,7 @@
     "dip52": 41.8016,
     "zirveye": -9.8,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "ENZL"
    },
@@ -1577,7 +1570,7 @@
     "dip52": 58.63,
     "zirveye": -11.44,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "THD"
    },
@@ -1594,7 +1587,7 @@
     "dip52": 33.69,
     "zirveye": -12.74,
     "para": "USD",
-    "zaman": "01.12.2026 12:49",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "KSA"
    }
@@ -1613,7 +1606,7 @@
     "dip52": 322.87,
     "zirveye": -33.02,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "GLD"
    },
@@ -1630,7 +1623,7 @@
     "dip52": 66.23,
     "zirveye": -32.96,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "IAU"
    },
@@ -1647,7 +1640,7 @@
     "dip52": 69.71,
     "zirveye": -32.82,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "GLDM"
    },
@@ -1664,7 +1657,7 @@
     "dip52": 33.54,
     "zirveye": -32.91,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "SGOL"
    },
@@ -1681,7 +1674,7 @@
     "dip52": 34.73,
     "zirveye": -32.83,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "AAAU"
    },
@@ -1698,7 +1691,7 @@
     "dip52": 58.14,
     "zirveye": -30.23,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "SGDM"
    },
@@ -1715,7 +1708,7 @@
     "dip52": 59.37,
     "zirveye": -31.91,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "RING"
    },
@@ -1732,7 +1725,7 @@
     "dip52": 68.4,
     "zirveye": -32.7,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "GDX"
    },
@@ -1749,7 +1742,7 @@
     "dip52": 81.26,
     "zirveye": -40.22,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "GDXJ"
    },
@@ -1766,7 +1759,7 @@
     "dip52": 34.2095,
     "zirveye": -30.54,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "GOAU"
    },
@@ -1783,7 +1776,7 @@
     "dip52": 38.77,
     "zirveye": -63.2,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "SIVR"
    },
@@ -1800,7 +1793,7 @@
     "dip52": 36.84,
     "zirveye": -63.26,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:07",
     "kaynak": "nasdaq",
     "ad": "SLV"
    },
@@ -1817,7 +1810,7 @@
     "dip52": 60.29,
     "zirveye": -40.85,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SIL"
    },
@@ -1834,7 +1827,7 @@
     "dip52": 18.52,
     "zirveye": -46.56,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SILJ"
    },
@@ -1851,7 +1844,7 @@
     "dip52": 146.45,
     "zirveye": -46.99,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "GLTR"
    },
@@ -1868,7 +1861,7 @@
     "dip52": 11.52,
     "zirveye": -52.94,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "PPLT"
    },
@@ -1885,7 +1878,7 @@
     "dip52": 15.46,
     "zirveye": -56.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "PALL"
    },
@@ -1902,7 +1895,7 @@
     "dip52": 55.49,
     "zirveye": -30.59,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "IGPT"
    },
@@ -1919,7 +1912,7 @@
     "dip52": 44.2,
     "zirveye": -24.82,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "ARTY"
    },
@@ -1936,7 +1929,7 @@
     "dip52": 55.88,
     "zirveye": -22.99,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "THNQ"
    },
@@ -1953,7 +1946,7 @@
     "dip52": 26.73,
     "zirveye": -33.61,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "WTAI"
    },
@@ -1970,7 +1963,7 @@
     "dip52": 56.92,
     "zirveye": -33.78,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "CHAT"
    },
@@ -1987,7 +1980,7 @@
     "dip52": 44.78,
     "zirveye": -19.77,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "AIQ"
    },
@@ -2004,7 +1997,7 @@
     "dip52": 122.15,
     "zirveye": -36.36,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "FTXL"
    },
@@ -2021,7 +2014,7 @@
     "dip52": 95.0767,
     "zirveye": -36.84,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SOXX"
    },
@@ -2038,7 +2031,7 @@
     "dip52": 75.66,
     "zirveye": -44.14,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "PSI"
    },
@@ -2055,7 +2048,7 @@
     "dip52": 52.78,
     "zirveye": -35.47,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SOXQ"
    },
@@ -2072,7 +2065,7 @@
     "dip52": 339.24,
     "zirveye": -32.84,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SMH"
    },
@@ -2089,7 +2082,7 @@
     "dip52": 127.5,
     "zirveye": -19.92,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "XLK"
    },
@@ -2106,7 +2099,7 @@
     "dip52": 173.53,
     "zirveye": -18.55,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "IYW"
    },
@@ -2123,7 +2116,7 @@
     "dip52": 199.44,
     "zirveye": -18.27,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "FTEC"
    },
@@ -2140,7 +2133,7 @@
     "dip52": 83.5875,
     "zirveye": -18.33,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "VGT"
    },
@@ -2157,7 +2150,7 @@
     "dip52": 558.28,
     "zirveye": -13.36,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "QQQ"
    },
@@ -2174,9 +2167,43 @@
     "dip52": 20.12,
     "zirveye": -27.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "DTCR"
+   },
+   "PAVE": {
+    "fiyat": 52.54,
+    "gun": 0.46,
+    "hafta": 7.14,
+    "ay1": -1.83,
+    "ay3": -5.01,
+    "ay6": -6.7,
+    "ybb": 9.94,
+    "yil1": 8.24,
+    "zirve52": 59.99,
+    "dip52": 47.79,
+    "zirveye": -12.42,
+    "para": "USD",
+    "zaman": "01.12.2026 13:08",
+    "kaynak": "nasdaq",
+    "ad": "PAVE"
+   },
+   "GRID": {
+    "fiyat": 156.36,
+    "gun": 1.76,
+    "hafta": 7.51,
+    "ay1": -4.95,
+    "ay3": -12.74,
+    "ay6": -19.01,
+    "ybb": 2.18,
+    "yil1": 2.41,
+    "zirve52": 199.8,
+    "dip52": 145.44,
+    "zirveye": -21.74,
+    "para": "USD",
+    "zaman": "01.12.2026 13:08",
+    "kaynak": "nasdaq",
+    "ad": "GRID"
    },
    "XLU": {
     "fiyat": 43.55,
@@ -2191,7 +2218,7 @@
     "dip52": 39.25,
     "zirveye": -8.76,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "XLU"
    },
@@ -2208,7 +2235,7 @@
     "dip52": 25.77,
     "zirveye": -25.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:50",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "SRVR"
    },
@@ -2225,7 +2252,7 @@
     "dip52": 50.04,
     "zirveye": -29.36,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "NUKZ"
    },
@@ -2242,7 +2269,7 @@
     "dip52": 33.61,
     "zirveye": -55.04,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "URNM"
    },
@@ -2259,7 +2286,7 @@
     "dip52": 26.79,
     "zirveye": -51.76,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "URA"
    },
@@ -2276,7 +2303,7 @@
     "dip52": 76.44,
     "zirveye": -50.14,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "NLR"
    },
@@ -2293,7 +2320,7 @@
     "dip52": 12.92,
     "zirveye": -62.58,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "URNJ"
    },
@@ -2310,7 +2337,7 @@
     "dip52": 22.74,
     "zirveye": -6.17,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "WCBR"
    },
@@ -2327,7 +2354,7 @@
     "dip52": 70.69,
     "zirveye": -3.85,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "HACK"
    },
@@ -2344,7 +2371,7 @@
     "dip52": 60.74,
     "zirveye": -8.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "CIBR"
    },
@@ -2361,7 +2388,7 @@
     "dip52": 41.26,
     "zirveye": -1.45,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "IHAK"
    },
@@ -2378,7 +2405,7 @@
     "dip52": 23.3,
     "zirveye": -2.46,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "BUG"
    },
@@ -2395,7 +2422,7 @@
     "dip52": 75.8854,
     "zirveye": -28.06,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "ROKT"
    },
@@ -2412,7 +2439,7 @@
     "dip52": 146.33,
     "zirveye": -14.77,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "PPA"
    },
@@ -2429,7 +2456,7 @@
     "dip52": 66.17,
     "zirveye": -15.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "ITA"
    },
@@ -2446,7 +2473,7 @@
     "dip52": 32.4766,
     "zirveye": -41.67,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "UFO"
    },
@@ -2463,7 +2490,7 @@
     "dip52": 24.87,
     "zirveye": -26.74,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "ARKX"
    },
@@ -2480,7 +2507,7 @@
     "dip52": 123.96,
     "zirveye": -16.04,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "XOP"
    },
@@ -2497,7 +2524,7 @@
     "dip52": 43.81,
     "zirveye": -11.17,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "XLE"
    },
@@ -2514,7 +2541,7 @@
     "dip52": 123.11,
     "zirveye": -11.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "VDE"
    },
@@ -2531,7 +2558,7 @@
     "dip52": 40.58,
     "zirveye": -11.54,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "IXC"
    },
@@ -2548,7 +2575,7 @@
     "dip52": 281.52,
     "zirveye": -20.91,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "OIH"
    },
@@ -2565,7 +2592,7 @@
     "dip52": 19.695,
     "zirveye": -22.81,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "FAN"
    },
@@ -2582,7 +2609,7 @@
     "dip52": 13.84,
     "zirveye": -37.31,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:08",
     "kaynak": "nasdaq",
     "ad": "ICLN"
    },
@@ -2599,7 +2626,7 @@
     "dip52": 36.87,
     "zirveye": -39.04,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "QCLN"
    },
@@ -2616,7 +2643,7 @@
     "dip52": 33.97,
     "zirveye": -49.7,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "TAN"
    },
@@ -2633,7 +2660,7 @@
     "dip52": 20.69,
     "zirveye": -52.13,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "PBW"
    },
@@ -2650,7 +2677,7 @@
     "dip52": 74.5598,
     "zirveye": -28.86,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "CARZ"
    },
@@ -2667,9 +2694,26 @@
     "dip52": 51.98,
     "zirveye": -38.62,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "LIT"
+   },
+   "DRIV": {
+    "fiyat": 27.275,
+    "gun": 1.55,
+    "hafta": 10.91,
+    "ay1": -6.05,
+    "ay3": -21.12,
+    "ay6": -34.43,
+    "ybb": -7.8,
+    "yil1": -7.49,
+    "zirve52": 42.53,
+    "dip52": 24.5925,
+    "zirveye": -35.87,
+    "para": "USD",
+    "zaman": "01.12.2026 13:09",
+    "kaynak": "nasdaq",
+    "ad": "DRIV"
    },
    "BATT": {
     "fiyat": 11.46,
@@ -2684,7 +2728,7 @@
     "dip52": 10.43,
     "zirveye": -36.44,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "BATT"
    },
@@ -2701,7 +2745,7 @@
     "dip52": 26.42,
     "zirveye": -36.21,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IDRV"
    },
@@ -2718,7 +2762,7 @@
     "dip52": 38.57,
     "zirveye": -11.76,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "VEGI"
    },
@@ -2735,7 +2779,7 @@
     "dip52": 72.42,
     "zirveye": -9.49,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "MOO"
    },
@@ -2752,7 +2796,7 @@
     "dip52": 25.44,
     "zirveye": -10.21,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "DBA"
    },
@@ -2769,7 +2813,7 @@
     "dip52": 44.035,
     "zirveye": -9.21,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "PBJ"
    },
@@ -2786,9 +2830,26 @@
     "dip52": 145.78,
     "zirveye": -11.14,
     "para": "USD",
-    "zaman": "01.12.2026 12:51",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IYM"
+   },
+   "XLB": {
+    "fiyat": 51.81,
+    "gun": -0.65,
+    "hafta": 7.18,
+    "ay1": -1.76,
+    "ay3": -2.58,
+    "ay6": 1.29,
+    "ybb": 14.24,
+    "yil1": 15.91,
+    "zirve52": 53.9,
+    "dip52": 43.39,
+    "zirveye": -3.88,
+    "para": "USD",
+    "zaman": "01.12.2026 13:09",
+    "kaynak": "nasdaq",
+    "ad": "XLB"
    },
    "VAW": {
     "fiyat": 225.63,
@@ -2803,7 +2864,7 @@
     "dip52": 198.845,
     "zirveye": -7.58,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "VAW"
    },
@@ -2820,7 +2881,7 @@
     "dip52": 50.92,
     "zirveye": -7.66,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "FMAT"
    },
@@ -2837,7 +2898,7 @@
     "dip52": 81.09,
     "zirveye": -17.23,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "SLX"
    },
@@ -2854,7 +2915,7 @@
     "dip52": 56.33,
     "zirveye": -35.39,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "COPX"
    },
@@ -2871,7 +2932,7 @@
     "dip52": 46.38,
     "zirveye": -27.14,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "PICK"
    },
@@ -2888,7 +2949,7 @@
     "dip52": 80.3,
     "zirveye": -32.98,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "XME"
    },
@@ -2905,7 +2966,7 @@
     "dip52": 42.06,
     "zirveye": -58.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "REMX"
    },
@@ -2922,7 +2983,7 @@
     "dip52": 86.9,
     "zirveye": -13.81,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "XTN"
    },
@@ -2939,7 +3000,7 @@
     "dip52": 72.18,
     "zirveye": -8.39,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IYT"
    },
@@ -2956,7 +3017,7 @@
     "dip52": 23.64,
     "zirveye": -14.73,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "JETS"
    },
@@ -2973,7 +3034,7 @@
     "dip52": 62.62,
     "zirveye": -10.95,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "KRE"
    },
@@ -2990,7 +3051,7 @@
     "dip52": 57.55,
     "zirveye": -11.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "KBE"
    },
@@ -3007,7 +3068,7 @@
     "dip52": 47.81,
     "zirveye": -4.02,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "XLF"
    },
@@ -3024,7 +3085,7 @@
     "dip52": 117.0,
     "zirveye": -4.2,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "VFH"
    },
@@ -3041,7 +3102,7 @@
     "dip52": 158.28,
     "zirveye": -12.33,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IAI"
    },
@@ -3058,7 +3119,7 @@
     "dip52": 118.46,
     "zirveye": -5.51,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "XBI"
    },
@@ -3075,9 +3136,43 @@
     "dip52": 160.41,
     "zirveye": -0.29,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IBB"
+   },
+   "XLV": {
+    "fiyat": 183.29,
+    "gun": -0.49,
+    "hafta": 3.41,
+    "ay1": -0.85,
+    "ay3": 7.09,
+    "ay6": 22.63,
+    "ybb": 18.4,
+    "yil1": 16.26,
+    "zirve52": 189.66,
+    "dip52": 142.84,
+    "zirveye": -3.36,
+    "para": "USD",
+    "zaman": "01.12.2026 13:09",
+    "kaynak": "nasdaq",
+    "ad": "XLV"
+   },
+   "VHT": {
+    "fiyat": 340.53,
+    "gun": -0.34,
+    "hafta": 4.24,
+    "ay1": -0.53,
+    "ay3": 6.1,
+    "ay6": 21.79,
+    "ybb": 18.3,
+    "yil1": 15.62,
+    "zirve52": 351.23,
+    "dip52": 265.36,
+    "zirveye": -3.05,
+    "para": "USD",
+    "zaman": "01.12.2026 13:09",
+    "kaynak": "nasdaq",
+    "ad": "VHT"
    },
    "IHI": {
     "fiyat": 57.17,
@@ -3092,24 +3187,24 @@
     "dip52": 47.55,
     "zirveye": -11.23,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IHI"
    },
    "BLOK": {
-    "fiyat": 45.71,
-    "gun": 1.35,
-    "hafta": 8.78,
-    "ay1": -10.81,
-    "ay3": -26.36,
-    "ay6": -32.74,
-    "ybb": -19.65,
-    "yil1": -26.96,
+    "fiyat": 45.73,
+    "gun": 1.4,
+    "hafta": 8.83,
+    "ay1": -10.77,
+    "ay3": -26.33,
+    "ay6": -32.71,
+    "ybb": -19.62,
+    "yil1": -26.93,
     "zirve52": 68.73,
     "dip52": 42.02,
-    "zirveye": -33.49,
+    "zirveye": -33.46,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "BLOK"
    },
@@ -3126,7 +3221,7 @@
     "dip52": 32.92,
     "zirveye": -40.62,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "IBIT"
    },
@@ -3143,7 +3238,7 @@
     "dip52": 14.35,
     "zirveye": -46.94,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "BITQ"
    },
@@ -3160,7 +3255,7 @@
     "dip52": 50.58,
     "zirveye": -40.52,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "FBTC"
    },
@@ -3177,7 +3272,7 @@
     "dip52": 35.2204,
     "zirveye": -52.05,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "ETHA"
    },
@@ -3194,7 +3289,7 @@
     "dip52": 20.7,
     "zirveye": -6.11,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:09",
     "kaynak": "nasdaq",
     "ad": "SCHH"
    },
@@ -3211,7 +3306,7 @@
     "dip52": 87.0,
     "zirveye": -5.82,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "VNQ"
    },
@@ -3228,7 +3323,7 @@
     "dip52": 40.01,
     "zirveye": -5.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "XLRE"
    },
@@ -3245,7 +3340,7 @@
     "dip52": 76.62,
     "zirveye": -1.64,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "XLP"
    },
@@ -3262,7 +3357,7 @@
     "dip52": 347.69,
     "zirveye": -3.11,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "VCR"
    },
@@ -3279,7 +3374,7 @@
     "dip52": 105.66,
     "zirveye": -3.44,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "XLY"
    },
@@ -3296,7 +3391,7 @@
     "dip52": 27.4,
     "zirveye": -2.18,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SCHD"
    },
@@ -3313,7 +3408,7 @@
     "dip52": 24.134,
     "zirveye": -2.09,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "HDV"
    },
@@ -3330,7 +3425,7 @@
     "dip52": 43.81,
     "zirveye": -2.59,
     "para": "USD",
-    "zaman": "01.12.2026 12:52",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "FDL"
    },
@@ -3347,7 +3442,7 @@
     "dip52": 87.54,
     "zirveye": -7.7,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "VYMI"
    },
@@ -3364,7 +3459,7 @@
     "dip52": 100.63,
     "zirveye": -2.91,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "DHS"
    },
@@ -3381,7 +3476,7 @@
     "dip52": 50.84,
     "zirveye": -11.24,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "JEPQ"
    },
@@ -3398,7 +3493,7 @@
     "dip52": 15.96,
     "zirveye": -11.31,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "QYLD"
    },
@@ -3415,7 +3510,7 @@
     "dip52": 37.9,
     "zirveye": -7.23,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "XYLD"
    },
@@ -3432,7 +3527,7 @@
     "dip52": 20.22,
     "zirveye": -19.65,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SDIV"
    },
@@ -3449,24 +3544,24 @@
     "dip52": 54.25,
     "zirveye": -5.08,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "JEPI"
    },
    "HLAL": {
-    "fiyat": 67.47,
-    "gun": 0.85,
-    "hafta": 7.2,
-    "ay1": -5.66,
-    "ay3": -7.13,
-    "ay6": -7.75,
-    "ybb": 8.77,
-    "yil1": 8.09,
+    "fiyat": 67.74,
+    "gun": 1.26,
+    "hafta": 7.63,
+    "ay1": -5.29,
+    "ay3": -6.76,
+    "ay6": -7.38,
+    "ybb": 9.21,
+    "yil1": 8.52,
     "zirve52": 76.54,
     "dip52": 57.46,
-    "zirveye": -11.85,
+    "zirveye": -11.5,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "HLAL"
    },
@@ -3483,7 +3578,7 @@
     "dip52": 28.42,
     "zirveye": -17.02,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "UMMA"
    },
@@ -3500,7 +3595,7 @@
     "dip52": 46.65,
     "zirveye": -10.16,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SPUS"
    },
@@ -3517,7 +3612,7 @@
     "dip52": 18.37,
     "zirveye": -13.44,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SPRE"
    },
@@ -3534,7 +3629,7 @@
     "dip52": 17.37,
     "zirveye": -6.15,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SPSK"
    },
@@ -3551,7 +3646,7 @@
     "dip52": 311.68,
     "zirveye": -6.11,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "VTI"
    },
@@ -3568,7 +3663,7 @@
     "dip52": 451.39,
     "zirveye": -6.58,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "DIA"
    },
@@ -3585,7 +3680,7 @@
     "dip52": 239.61,
     "zirveye": -10.39,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "IWM"
    },
@@ -3602,7 +3697,7 @@
     "dip52": 100.28,
     "zirveye": -0.01,
     "para": "USD",
-    "zaman": "01.12.2026 12:53",
+    "zaman": "01.12.2026 13:10",
     "kaynak": "nasdaq",
     "ad": "SGOV"
    }

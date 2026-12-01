@@ -2283,16 +2283,6 @@
   "gun_tarihi": "2026-12-01",
   "zaman": "01.12.2026 12:46",
   "grup": "emtia",
-  "sembol": "NG=F",
-  "ad": "Doğalgaz (ABD)",
-  "degisim": -3.35,
-  "fiyat": 9.51,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
-  "grup": "emtia",
   "sembol": "CC=F",
   "ad": "Kakao",
   "degisim": -5.56,
@@ -2301,7 +2291,17 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
+  "grup": "emtia",
+  "sembol": "NG=F",
+  "ad": "Doğalgaz (ABD)",
+  "degisim": -3.35,
+  "fiyat": 9.51,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-01",
+  "zaman": "01.12.2026 13:04",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
@@ -2311,7 +2311,7 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "abd_hisse",
   "sembol": "SMR",
   "ad": "NuScale Power",
@@ -2321,7 +2321,7 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "abd_hisse",
   "sembol": "MU",
   "ad": "Micron",
@@ -2331,17 +2331,17 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "ulke_etf",
   "sembol": "EWY",
   "ad": "EWY",
-  "degisim": 6.54,
-  "fiyat": 144.75,
+  "degisim": 6.42,
+  "fiyat": 144.58,
   "esik": 4.0
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "ulke_etf",
   "sembol": "EWT",
   "ad": "EWT",
@@ -2351,7 +2351,7 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "tema_etf",
   "sembol": "WTAI",
   "ad": "WTAI",
@@ -2361,7 +2361,7 @@
  },
  {
   "gun_tarihi": "2026-12-01",
-  "zaman": "01.12.2026 12:46",
+  "zaman": "01.12.2026 13:04",
   "grup": "tema_etf",
   "sembol": "CHAT",
   "ad": "CHAT",
