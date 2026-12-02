@@ -1638,5 +1638,45 @@
   "degisim": 6.1,
   "fiyat": 23.83,
   "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-02",
+  "zaman": "02.12.2026 19:38",
+  "grup": "emtia",
+  "sembol": "PA=F",
+  "ad": "Paladyum (ons $)",
+  "degisim": 7.12,
+  "fiyat": 17.45,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-02",
+  "zaman": "02.12.2026 19:38",
+  "grup": "emtia",
+  "sembol": "TTF=F",
+  "ad": "Doğalgaz (TTF)",
+  "degisim": 4.85,
+  "fiyat": 87.8,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-02",
+  "zaman": "02.12.2026 19:38",
+  "grup": "emtia",
+  "sembol": "CC=F",
+  "ad": "Kakao",
+  "degisim": 4.24,
+  "fiyat": 5437,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-02",
+  "zaman": "02.12.2026 19:38",
+  "grup": "tema_etf",
+  "sembol": "PALL",
+  "ad": "PALL",
+  "degisim": 7.0,
+  "fiyat": 17.43,
+  "esik": 5.0
  }
 ]
