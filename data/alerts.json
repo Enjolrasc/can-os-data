@@ -1,105 +1,5 @@
 [
  {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "emtia",
-  "sembol": "PA=F",
-  "ad": "Paladyum (ons $)",
-  "degisim": -4.69,
-  "fiyat": 15.46,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "tema_etf",
-  "sembol": "IGPT",
-  "ad": "IGPT",
-  "degisim": -5.12,
-  "fiyat": 70.29,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "tema_etf",
-  "sembol": "WTAI",
-  "ad": "WTAI",
-  "degisim": -5.48,
-  "fiyat": 29.66,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "tema_etf",
-  "sembol": "FTXL",
-  "ad": "FTXL",
-  "degisim": -7.84,
-  "fiyat": 175.78,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "tema_etf",
-  "sembol": "PSI",
-  "ad": "PSI",
-  "degisim": -10.54,
-  "fiyat": 95.62,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 04:12",
-  "grup": "tema_etf",
-  "sembol": "BITQ",
-  "ad": "BITQ",
-  "degisim": -5.57,
-  "fiyat": 14.75,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 20:22",
-  "grup": "emtia",
-  "sembol": "CL=F",
-  "ad": "WTI petrol",
-  "degisim": 3.29,
-  "fiyat": 139.89,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 20:22",
-  "grup": "emtia",
-  "sembol": "TTF=F",
-  "ad": "Doğalgaz (TTF)",
-  "degisim": -4.82,
-  "fiyat": 87.06,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 20:22",
-  "grup": "emtia",
-  "sembol": "SB=F",
-  "ad": "Şeker",
-  "degisim": 3.65,
-  "fiyat": 11.07,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-11-26",
-  "zaman": "26.11.2026 20:22",
-  "grup": "endeks",
-  "sembol": "^VIX",
-  "ad": "VIX (korku endeksi)",
-  "degisim": 4.44,
-  "fiyat": 23.28,
-  "esik": 2.0
- },
- {
   "gun_tarihi": "2026-11-27",
   "zaman": "27.11.2026 06:43",
   "grup": "emtia",
@@ -1482,6 +1382,166 @@
  {
   "gun_tarihi": "2026-12-03",
   "zaman": "03.12.2026 23:55",
+  "grup": "tema_etf",
+  "sembol": "FBTC",
+  "ad": "FBTC",
+  "degisim": -11.99,
+  "fiyat": 45.615,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "SI=F",
+  "ad": "Gümüş (ons $)",
+  "degisim": 3.17,
+  "fiyat": 41.525,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "BZ=F",
+  "ad": "Brent petrol",
+  "degisim": -3.07,
+  "fiyat": 60.715,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "CL=F",
+  "ad": "WTI petrol",
+  "degisim": -3.6,
+  "fiyat": 140.23,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "HO=F",
+  "ad": "Dizel (ULSD)",
+  "degisim": -4.85,
+  "fiyat": 3.5807,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "NG=F",
+  "ad": "Doğalgaz (ABD)",
+  "degisim": 4.46,
+  "fiyat": 10.31,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "emtia",
+  "sembol": "TTF=F",
+  "ad": "Doğalgaz (TTF)",
+  "degisim": -6.73,
+  "fiyat": 81.64,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "abd_hisse",
+  "sembol": "SGHC",
+  "ad": "Super Group",
+  "degisim": 9.21,
+  "fiyat": 11.5,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "ulke_etf",
+  "sembol": "EWY",
+  "ad": "EWY",
+  "degisim": 4.64,
+  "fiyat": 155.18,
+  "esik": 4.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "WCBR",
+  "ad": "WCBR",
+  "degisim": 11.34,
+  "fiyat": 54.02,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "HACK",
+  "ad": "HACK",
+  "degisim": 9.82,
+  "fiyat": 141.36,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "CIBR",
+  "ad": "CIBR",
+  "degisim": 8.34,
+  "fiyat": 110.75,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "IHAK",
+  "ad": "IHAK",
+  "degisim": 9.47,
+  "fiyat": 84.305,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "BUG",
+  "ad": "BUG",
+  "degisim": 11.41,
+  "fiyat": 56.71,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "IBIT",
+  "ad": "IBIT",
+  "degisim": -12.0,
+  "fiyat": 29.675,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
+  "grup": "tema_etf",
+  "sembol": "BITQ",
+  "ad": "BITQ",
+  "degisim": -6.57,
+  "fiyat": 15.155,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 00:05",
   "grup": "tema_etf",
   "sembol": "FBTC",
   "ad": "FBTC",
