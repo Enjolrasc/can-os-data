@@ -1391,26 +1391,6 @@
  },
  {
   "gun_tarihi": "2026-12-04",
-  "zaman": "04.12.2026 00:05",
-  "grup": "emtia",
-  "sembol": "HO=F",
-  "ad": "Dizel (ULSD)",
-  "degisim": -4.85,
-  "fiyat": 3.5807,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-04",
-  "zaman": "04.12.2026 09:58",
-  "grup": "tema_etf",
-  "sembol": "PSI",
-  "ad": "PSI",
-  "degisim": 5.02,
-  "fiyat": 113.41,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-12-04",
   "zaman": "04.12.2026 13:44",
   "grup": "emtia",
   "sembol": "SI=F",
@@ -1468,16 +1448,6 @@
   "degisim": 9.9,
   "fiyat": 11.5724,
   "esik": 6.0
- },
- {
-  "gun_tarihi": "2026-12-04",
-  "zaman": "04.12.2026 13:44",
-  "grup": "ulke_etf",
-  "sembol": "EWY",
-  "ad": "EWY",
-  "degisim": 4.64,
-  "fiyat": 155.18,
-  "esik": 4.0
  },
  {
   "gun_tarihi": "2026-12-04",
@@ -1557,6 +1527,166 @@
   "ad": "FBTC",
   "degisim": -11.99,
   "fiyat": 45.615,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "emtia",
+  "sembol": "HO=F",
+  "ad": "Dizel (ULSD)",
+  "degisim": -3.94,
+  "fiyat": 3.4487,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "endeks",
+  "sembol": "^IXIC",
+  "ad": "Nasdaq Composite",
+  "degisim": -2.37,
+  "fiyat": 24186.34,
+  "esik": 2.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "endeks",
+  "sembol": "^NDX",
+  "ad": "Nasdaq-100",
+  "degisim": -2.41,
+  "fiyat": 26946.56,
+  "esik": 2.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "endeks",
+  "sembol": "^VIX",
+  "ad": "VIX (korku endeksi)",
+  "degisim": 5.41,
+  "fiyat": 19.28,
+  "esik": 2.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "abd_hisse",
+  "sembol": "MU",
+  "ad": "Micron",
+  "degisim": -6.14,
+  "fiyat": 714.3978,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "abd_hisse",
+  "sembol": "NVDA",
+  "ad": "Nvidia",
+  "degisim": -8.97,
+  "fiyat": 137.06,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "abd_hisse",
+  "sembol": "AVGO",
+  "ad": "Broadcom",
+  "degisim": -8.8,
+  "fiyat": 313.795,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "abd_hisse",
+  "sembol": "ORCL",
+  "ad": "Oracle",
+  "degisim": -7.87,
+  "fiyat": 99.22,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "ulke_etf",
+  "sembol": "EWY",
+  "ad": "EWY",
+  "degisim": -5.12,
+  "fiyat": 147.24,
+  "esik": 4.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "ulke_etf",
+  "sembol": "EWT",
+  "ad": "EWT",
+  "degisim": -4.51,
+  "fiyat": 89.56,
+  "esik": 4.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "CHAT",
+  "ad": "CHAT",
+  "degisim": -5.03,
+  "fiyat": 69.405,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "FTXL",
+  "ad": "FTXL",
+  "degisim": -6.11,
+  "fiyat": 188.39,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "SOXX",
+  "ad": "SOXX",
+  "degisim": -6.51,
+  "fiyat": 137.71,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "PSI",
+  "ad": "PSI",
+  "degisim": -6.5,
+  "fiyat": 106.04,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "SOXQ",
+  "ad": "SOXQ",
+  "degisim": -6.38,
+  "fiyat": 73.7499,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-04",
+  "zaman": "04.12.2026 18:38",
+  "grup": "tema_etf",
+  "sembol": "SMH",
+  "ad": "SMH",
+  "degisim": -6.02,
+  "fiyat": 440.935,
   "esik": 5.0
  }
 ]

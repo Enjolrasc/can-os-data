@@ -1,6 +1,6 @@
   Yahoo oturumu açılamadı: HTTP Error 429: Too Many Requests
 Yahoo oturumu: yok (yedek kaynaklar kullanılacak)
-04.12.2026 13:44 · 214 sembol alındı · kaynaklar: {'ecb': 6, 'ecb-hesap': 1, 'vekil:GLD': 1, 'vekil:SLV': 1, 'vekil:PPLT': 1, 'vekil:PALL': 1, 'vekil:BNO': 1, 'vekil:USO': 1, 'tradingview': 6, 'vekil:UNG': 1, 'vekil:CPER': 1, 'vekil:WEAT': 1, 'vekil:CORN': 1, 'vekil:SOYB': 1, 'vekil:CANE': 1, 'vekil:SPY': 1, 'nasdaq': 185, 'vekil:IWM': 1, 'vekil:DIA': 1, 'vekil:VIXY': 1} · başarısız: 0
-screener: 7320 hisse
-tazelik: {'beklenen': '2026-12-03', 'liste_tarihi': '2026-12-03', 'fiyat_farki_medyan_yuzde': 0.0, 'eski': False}
-{"sp500": [501, 258, 238, "$462 mr", null], "ndx": [101, 49, 52, "$289 mr", null], "r2k": [2000, 930, 1047, "$44 mr", null]}
+04.12.2026 18:38 · 214 sembol alındı · kaynaklar: {'ecb': 6, 'ecb-hesap': 1, 'vekil:GLD': 1, 'vekil:SLV': 1, 'vekil:PPLT': 1, 'vekil:PALL': 1, 'vekil:BNO': 1, 'vekil:USO': 1, 'tradingview': 6, 'vekil:UNG': 1, 'vekil:CPER': 1, 'vekil:WEAT': 1, 'vekil:CORN': 1, 'vekil:SOYB': 1, 'vekil:CANE': 1, 'vekil:SPY': 1, 'nasdaq': 185, 'vekil:IWM': 1, 'vekil:DIA': 1, 'vekil:VIXY': 1} · başarısız: 0
+screener: 7311 hisse
+tazelik: {'beklenen': '2026-12-03', 'liste_tarihi': None, 'fiyat_farki_medyan_yuzde': 3.057, 'eski': True}
+{"sp500": [501, 258, 238, "$462 mr", null], "ndx": [101, 49, 52, "$289 mr", null], "r2k": [2000, 931, 1046, "$44 mr", null]}
