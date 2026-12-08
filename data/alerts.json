@@ -1291,7 +1291,7 @@
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -1301,52 +1301,52 @@
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
-  "degisim": 5.28,
-  "fiyat": 20.635,
+  "degisim": 5.31,
+  "fiyat": 20.64,
   "esik": 2.0
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "abd_hisse",
   "sembol": "SMR",
   "ad": "NuScale Power",
-  "degisim": -8.71,
-  "fiyat": 3.25,
+  "degisim": -8.99,
+  "fiyat": 3.24,
   "esik": 6.0
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "abd_hisse",
   "sembol": "MU",
   "ad": "Micron",
-  "degisim": -6.82,
-  "fiyat": 677.49,
+  "degisim": -6.73,
+  "fiyat": 678.12,
   "esik": 6.0
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "ulke_etf",
   "sembol": "EWT",
   "ad": "EWT",
-  "degisim": -5.48,
-  "fiyat": 84.92,
+  "degisim": -5.53,
+  "fiyat": 84.87,
   "esik": 4.0
  },
  {
   "gun_tarihi": "2026-12-08",
-  "zaman": "08.12.2026 10:12",
+  "zaman": "08.12.2026 22:08",
   "grup": "tema_etf",
   "sembol": "ETHA",
   "ad": "ETHA",
-  "degisim": -5.07,
-  "fiyat": 32.95,
+  "degisim": -5.1,
+  "fiyat": 32.94,
   "esik": 5.0
  }
 ]
