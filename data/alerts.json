@@ -1261,7 +1261,7 @@
  },
  {
   "gun_tarihi": "2026-12-09",
-  "zaman": "09.12.2026 07:10",
+  "zaman": "09.12.2026 08:23",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -1271,7 +1271,7 @@
  },
  {
   "gun_tarihi": "2026-12-09",
-  "zaman": "09.12.2026 07:10",
+  "zaman": "09.12.2026 08:23",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
@@ -1281,7 +1281,7 @@
  },
  {
   "gun_tarihi": "2026-12-09",
-  "zaman": "09.12.2026 07:10",
+  "zaman": "09.12.2026 08:23",
   "grup": "abd_hisse",
   "sembol": "APP",
   "ad": "AppLovin",
@@ -1291,12 +1291,22 @@
  },
  {
   "gun_tarihi": "2026-12-09",
-  "zaman": "09.12.2026 07:10",
+  "zaman": "09.12.2026 08:23",
   "grup": "tema_etf",
   "sembol": "WCBR",
   "ad": "WCBR",
   "degisim": 5.87,
   "fiyat": 55.675,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-09",
+  "zaman": "09.12.2026 08:23",
+  "grup": "tema_etf",
+  "sembol": "BUG",
+  "ad": "BUG",
+  "degisim": 5.3,
+  "fiyat": 58.4325,
   "esik": 5.0
  }
 ]
