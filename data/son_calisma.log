@@ -1,16 +1,6 @@
   Yahoo oturumu açılamadı: HTTP Error 429: Too Many Requests
 Yahoo oturumu: yok (yedek kaynaklar kullanılacak)
-09.12.2026 08:23 · 204 sembol alındı · kaynaklar: {'ecb': 6, 'ecb-hesap': 1, 'vekil:GLD': 1, 'vekil:SLV': 1, 'vekil:PPLT': 1, 'vekil:PALL': 1, 'vekil:BNO': 1, 'vekil:USO': 1, 'tradingview': 6, 'vekil:UNG': 1, 'vekil:CPER': 1, 'vekil:WEAT': 1, 'vekil:CORN': 1, 'vekil:SOYB': 1, 'vekil:CANE': 1, 'vekil:SPY': 1, 'nasdaq': 175, 'vekil:IWM': 1, 'vekil:DIA': 1, 'vekil:VIXY': 1} · başarısız: 10
-  ! IYW: nasdaq: boş veri | stooq: boş veri
-  ! FTEC: nasdaq: boş veri | stooq: boş veri
-  ! ROKT: nasdaq: boş veri | stooq: boş veri
-  ! PPA: nasdaq: boş veri | stooq: boş veri
-  ! ITA: nasdaq: boş veri | stooq: boş veri
-  ! UFO: nasdaq: boş veri | stooq: boş veri
-  ! ARKX: nasdaq: boş veri | stooq: boş veri
-  ! XOP: nasdaq: boş veri | stooq: boş veri
-  ! XLE: nasdaq: boş veri | stooq: boş veri
-  ! VDE: nasdaq: boş veri | stooq: boş veri
+09.12.2026 08:59 · 214 sembol alındı · kaynaklar: {'ecb': 6, 'ecb-hesap': 1, 'vekil:GLD': 1, 'vekil:SLV': 1, 'vekil:PPLT': 1, 'vekil:PALL': 1, 'vekil:BNO': 1, 'vekil:USO': 1, 'tradingview': 6, 'vekil:UNG': 1, 'vekil:CPER': 1, 'vekil:WEAT': 1, 'vekil:CORN': 1, 'vekil:SOYB': 1, 'vekil:CANE': 1, 'vekil:SPY': 1, 'nasdaq': 185, 'vekil:IWM': 1, 'vekil:DIA': 1, 'vekil:VIXY': 1} · başarısız: 0
 screener: 7312 hisse
 tazelik: {'beklenen': '2026-12-08', 'liste_tarihi': '2026-12-08', 'fiyat_farki_medyan_yuzde': 0.0, 'eski': False}
 {"sp500": [503, 221, 280, "$421 mr", 0.82], "ndx": [101, 51, 50, "$249 mr", 0.78], "r2k": [2000, 820, 1157, "$38 mr", 0.84]}
