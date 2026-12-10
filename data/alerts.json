@@ -1192,62 +1192,12 @@
  {
   "gun_tarihi": "2026-12-10",
   "zaman": "10.12.2026 00:50",
-  "grup": "emtia",
-  "sembol": "SI=F",
-  "ad": "Gümüş (ons $)",
-  "degisim": 4.44,
-  "fiyat": 42.53,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "emtia",
-  "sembol": "PL=F",
-  "ad": "Platin (ons $)",
-  "degisim": 3.98,
-  "fiyat": 12.675,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "emtia",
-  "sembol": "TTF=F",
-  "ad": "Doğalgaz (TTF)",
-  "degisim": -3.56,
-  "fiyat": 76.61,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
   "degisim": -2.55,
   "fiyat": 19.265,
   "esik": 2.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "abd_hisse",
-  "sembol": "MU",
-  "ad": "Micron",
-  "degisim": 11.12,
-  "fiyat": 739.1,
-  "esik": 6.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "tema_etf",
-  "sembol": "WCBR",
-  "ad": "WCBR",
-  "degisim": -5.01,
-  "fiyat": 52.87,
-  "esik": 5.0
  },
  {
   "gun_tarihi": "2026-12-10",
@@ -1261,7 +1211,57 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
+  "zaman": "10.12.2026 12:16",
+  "grup": "emtia",
+  "sembol": "SI=F",
+  "ad": "Gümüş (ons $)",
+  "degisim": 4.44,
+  "fiyat": 42.53,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:16",
+  "grup": "emtia",
+  "sembol": "PL=F",
+  "ad": "Platin (ons $)",
+  "degisim": 3.98,
+  "fiyat": 12.675,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:16",
+  "grup": "emtia",
+  "sembol": "TTF=F",
+  "ad": "Doğalgaz (TTF)",
+  "degisim": -4.39,
+  "fiyat": 75.954,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:16",
+  "grup": "abd_hisse",
+  "sembol": "MU",
+  "ad": "Micron",
+  "degisim": 7.74,
+  "fiyat": 716.61,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:16",
+  "grup": "tema_etf",
+  "sembol": "WCBR",
+  "ad": "WCBR",
+  "degisim": -5.01,
+  "fiyat": 52.87,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:16",
   "grup": "tema_etf",
   "sembol": "BITQ",
   "ad": "BITQ",
@@ -1271,7 +1271,7 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
+  "zaman": "10.12.2026 12:16",
   "grup": "tema_etf",
   "sembol": "FBTC",
   "ad": "FBTC",
