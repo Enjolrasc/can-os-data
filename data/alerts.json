@@ -1191,27 +1191,7 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "endeks",
-  "sembol": "^VIX",
-  "ad": "VIX (korku endeksi)",
-  "degisim": -2.55,
-  "fiyat": 19.265,
-  "esik": 2.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 00:50",
-  "grup": "tema_etf",
-  "sembol": "IBIT",
-  "ad": "IBIT",
-  "degisim": 5.66,
-  "fiyat": 28.37,
-  "esik": 5.0
- },
- {
-  "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
   "grup": "emtia",
   "sembol": "SI=F",
   "ad": "Gümüş (ons $)",
@@ -1221,7 +1201,7 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
   "grup": "emtia",
   "sembol": "PL=F",
   "ad": "Platin (ons $)",
@@ -1231,7 +1211,7 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -1241,17 +1221,27 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
+  "grup": "endeks",
+  "sembol": "^VIX",
+  "ad": "VIX (korku endeksi)",
+  "degisim": -2.55,
+  "fiyat": 19.265,
+  "esik": 2.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:52",
   "grup": "abd_hisse",
   "sembol": "MU",
   "ad": "Micron",
-  "degisim": 7.74,
-  "fiyat": 716.61,
+  "degisim": 8.15,
+  "fiyat": 719.359,
   "esik": 6.0
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
   "grup": "tema_etf",
   "sembol": "WCBR",
   "ad": "WCBR",
@@ -1261,7 +1251,17 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
+  "grup": "tema_etf",
+  "sembol": "IBIT",
+  "ad": "IBIT",
+  "degisim": 5.66,
+  "fiyat": 28.37,
+  "esik": 5.0
+ },
+ {
+  "gun_tarihi": "2026-12-10",
+  "zaman": "10.12.2026 12:52",
   "grup": "tema_etf",
   "sembol": "BITQ",
   "ad": "BITQ",
@@ -1271,7 +1271,7 @@
  },
  {
   "gun_tarihi": "2026-12-10",
-  "zaman": "10.12.2026 12:16",
+  "zaman": "10.12.2026 12:52",
   "grup": "tema_etf",
   "sembol": "FBTC",
   "ad": "FBTC",
