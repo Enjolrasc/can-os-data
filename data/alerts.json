@@ -1091,7 +1091,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "GC=F",
   "ad": "Altın (ons $)",
@@ -1101,7 +1101,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "SI=F",
   "ad": "Gümüş (ons $)",
@@ -1111,7 +1111,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "PL=F",
   "ad": "Platin (ons $)",
@@ -1121,7 +1121,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "PA=F",
   "ad": "Paladyum (ons $)",
@@ -1131,7 +1131,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "NG=F",
   "ad": "Doğalgaz (ABD)",
@@ -1141,7 +1141,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "emtia",
   "sembol": "HG=F",
   "ad": "Bakır (libre $)",
@@ -1151,7 +1151,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^GSPC",
   "ad": "S&P 500",
@@ -1161,7 +1161,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^IXIC",
   "ad": "Nasdaq Composite",
@@ -1171,7 +1171,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^NDX",
   "ad": "Nasdaq-100",
@@ -1181,7 +1181,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^RUT",
   "ad": "Russell 2000",
@@ -1191,7 +1191,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^DJI",
   "ad": "Dow Jones",
@@ -1201,7 +1201,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
@@ -1211,7 +1211,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "abd_hisse",
   "sembol": "SMR",
   "ad": "NuScale Power",
@@ -1221,7 +1221,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "abd_hisse",
   "sembol": "CRH",
   "ad": "CRH",
@@ -1231,7 +1231,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "ulke_etf",
   "sembol": "EWY",
   "ad": "EWY",
@@ -1241,7 +1241,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "ulke_etf",
   "sembol": "EPU",
   "ad": "EPU",
@@ -1251,7 +1251,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "ulke_etf",
   "sembol": "EZA",
   "ad": "EZA",
@@ -1261,7 +1261,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "ulke_etf",
   "sembol": "EPOL",
   "ad": "EPOL",
@@ -1271,7 +1271,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "ulke_etf",
   "sembol": "EWT",
   "ad": "EWT",
@@ -1281,7 +1281,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SGDM",
   "ad": "SGDM",
@@ -1291,7 +1291,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "RING",
   "ad": "RING",
@@ -1301,7 +1301,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "GDX",
   "ad": "GDX",
@@ -1311,7 +1311,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "GDXJ",
   "ad": "GDXJ",
@@ -1321,7 +1321,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "GOAU",
   "ad": "GOAU",
@@ -1331,7 +1331,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SIVR",
   "ad": "SIVR",
@@ -1341,7 +1341,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SLV",
   "ad": "SLV",
@@ -1351,7 +1351,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SIL",
   "ad": "SIL",
@@ -1361,7 +1361,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SILJ",
   "ad": "SILJ",
@@ -1371,7 +1371,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "GLTR",
   "ad": "GLTR",
@@ -1381,7 +1381,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "PPLT",
   "ad": "PPLT",
@@ -1391,7 +1391,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "PALL",
   "ad": "PALL",
@@ -1401,7 +1401,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SOXX",
   "ad": "SOXX",
@@ -1411,7 +1411,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "SMH",
   "ad": "SMH",
@@ -1421,7 +1421,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "URA",
   "ad": "URA",
@@ -1431,7 +1431,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "COPX",
   "ad": "COPX",
@@ -1441,7 +1441,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "XME",
   "ad": "XME",
@@ -1451,7 +1451,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "BLOK",
   "ad": "BLOK",
@@ -1461,7 +1461,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "IBIT",
   "ad": "IBIT",
@@ -1471,7 +1471,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "BITQ",
   "ad": "BITQ",
@@ -1481,7 +1481,7 @@
  },
  {
   "gun_tarihi": "2026-12-11",
-  "zaman": "11.12.2026 13:49",
+  "zaman": "11.12.2026 14:00",
   "grup": "tema_etf",
   "sembol": "FBTC",
   "ad": "FBTC",
