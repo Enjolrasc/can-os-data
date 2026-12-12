@@ -1191,7 +1191,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "emtia",
   "sembol": "BZ=F",
   "ad": "Brent petrol",
@@ -1201,7 +1201,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "emtia",
   "sembol": "CL=F",
   "ad": "WTI petrol",
@@ -1211,7 +1211,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "emtia",
   "sembol": "HO=F",
   "ad": "Dizel (ULSD)",
@@ -1221,7 +1221,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -1231,7 +1231,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
@@ -1241,7 +1241,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "abd_hisse",
   "sembol": "MU",
   "ad": "Micron",
@@ -1251,7 +1251,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "abd_hisse",
   "sembol": "AVGO",
   "ad": "Broadcom",
@@ -1261,7 +1261,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "tema_etf",
   "sembol": "XOP",
   "ad": "XOP",
@@ -1271,7 +1271,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "tema_etf",
   "sembol": "OIH",
   "ad": "OIH",
@@ -1281,7 +1281,7 @@
  },
  {
   "gun_tarihi": "2026-12-12",
-  "zaman": "12.12.2026 13:54",
+  "zaman": "12.12.2026 14:19",
   "grup": "tema_etf",
   "sembol": "JETS",
   "ad": "JETS",
