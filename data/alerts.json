@@ -913,16 +913,6 @@
   "gun_tarihi": "2026-12-15",
   "zaman": "15.12.2026 05:53",
   "grup": "emtia",
-  "sembol": "SI=F",
-  "ad": "Gümüş (ons $)",
-  "degisim": -3.96,
-  "fiyat": 37.7618,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 05:53",
-  "grup": "emtia",
   "sembol": "PA=F",
   "ad": "Paladyum (ons $)",
   "degisim": -3.0,
@@ -931,7 +921,17 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 18:19",
+  "zaman": "15.12.2026 18:34",
+  "grup": "emtia",
+  "sembol": "SI=F",
+  "ad": "Gümüş (ons $)",
+  "degisim": -3.99,
+  "fiyat": 37.75,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-15",
+  "zaman": "15.12.2026 18:34",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -941,7 +941,7 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 18:19",
+  "zaman": "15.12.2026 18:34",
   "grup": "emtia",
   "sembol": "HG=F",
   "ad": "Bakır (libre $)",
@@ -951,7 +951,7 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 18:19",
+  "zaman": "15.12.2026 18:34",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
@@ -961,7 +961,7 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 18:19",
+  "zaman": "15.12.2026 18:34",
   "grup": "ulke_etf",
   "sembol": "GREK",
   "ad": "GREK",
