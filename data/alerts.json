@@ -931,7 +931,7 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 05:53",
+  "zaman": "15.12.2026 18:19",
   "grup": "emtia",
   "sembol": "TTF=F",
   "ad": "Doğalgaz (TTF)",
@@ -941,32 +941,32 @@
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 05:53",
+  "zaman": "15.12.2026 18:19",
   "grup": "emtia",
   "sembol": "HG=F",
   "ad": "Bakır (libre $)",
-  "degisim": -3.11,
-  "fiyat": 31.48,
+  "degisim": -3.14,
+  "fiyat": 31.47,
   "esik": 3.0
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 05:53",
+  "zaman": "15.12.2026 18:19",
   "grup": "endeks",
   "sembol": "^VIX",
   "ad": "VIX (korku endeksi)",
-  "degisim": 2.48,
-  "fiyat": 21.86,
+  "degisim": 2.34,
+  "fiyat": 21.83,
   "esik": 2.0
  },
  {
   "gun_tarihi": "2026-12-15",
-  "zaman": "15.12.2026 05:53",
+  "zaman": "15.12.2026 18:19",
   "grup": "ulke_etf",
   "sembol": "GREK",
   "ad": "GREK",
-  "degisim": -6.12,
-  "fiyat": 71.595,
+  "degisim": -6.08,
+  "fiyat": 71.62,
   "esik": 4.0
  }
 ]
