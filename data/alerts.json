@@ -911,56 +911,6 @@
  },
  {
   "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 05:41",
-  "grup": "emtia",
-  "sembol": "TTF=F",
-  "ad": "Doğalgaz (TTF)",
-  "degisim": -4.45,
-  "fiyat": 74.666,
-  "esik": 3.0
- },
- {
-  "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
-  "grup": "endeks",
-  "sembol": "^VIX",
-  "ad": "VIX (korku endeksi)",
-  "degisim": 2.4,
-  "fiyat": 22.355,
-  "esik": 2.0
- },
- {
-  "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
-  "grup": "abd_hisse",
-  "sembol": "ORCL",
-  "ad": "Oracle",
-  "degisim": 9.89,
-  "fiyat": 108.355,
-  "esik": 6.0
- },
- {
-  "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
-  "grup": "ulke_etf",
-  "sembol": "EWY",
-  "ad": "EWY",
-  "degisim": -14.48,
-  "fiyat": 119.28,
-  "esik": 4.0
- },
- {
-  "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
-  "grup": "ulke_etf",
-  "sembol": "EWT",
-  "ad": "EWT",
-  "degisim": -11.96,
-  "fiyat": 70.93,
-  "esik": 4.0
- },
- {
-  "gun_tarihi": "2026-12-16",
   "zaman": "16.12.2026 12:34",
   "grup": "ulke_etf",
   "sembol": "EWQ",
@@ -971,22 +921,72 @@
  },
  {
   "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
+  "zaman": "16.12.2026 20:38",
+  "grup": "emtia",
+  "sembol": "TTF=F",
+  "ad": "Doğalgaz (TTF)",
+  "degisim": -6.58,
+  "fiyat": 66.965,
+  "esik": 3.0
+ },
+ {
+  "gun_tarihi": "2026-12-16",
+  "zaman": "16.12.2026 20:38",
+  "grup": "endeks",
+  "sembol": "^VIX",
+  "ad": "VIX (korku endeksi)",
+  "degisim": 2.24,
+  "fiyat": 22.32,
+  "esik": 2.0
+ },
+ {
+  "gun_tarihi": "2026-12-16",
+  "zaman": "16.12.2026 20:38",
+  "grup": "abd_hisse",
+  "sembol": "ORCL",
+  "ad": "Oracle",
+  "degisim": 9.86,
+  "fiyat": 108.32,
+  "esik": 6.0
+ },
+ {
+  "gun_tarihi": "2026-12-16",
+  "zaman": "16.12.2026 20:38",
   "grup": "ulke_etf",
-  "sembol": "TUR",
-  "ad": "TUR",
-  "degisim": -5.26,
-  "fiyat": 27.45,
+  "sembol": "EWY",
+  "ad": "EWY",
+  "degisim": -14.45,
+  "fiyat": 119.32,
   "esik": 4.0
  },
  {
   "gun_tarihi": "2026-12-16",
-  "zaman": "16.12.2026 12:34",
+  "zaman": "16.12.2026 20:38",
+  "grup": "ulke_etf",
+  "sembol": "EWT",
+  "ad": "EWT",
+  "degisim": -11.98,
+  "fiyat": 70.92,
+  "esik": 4.0
+ },
+ {
+  "gun_tarihi": "2026-12-16",
+  "zaman": "16.12.2026 20:38",
+  "grup": "ulke_etf",
+  "sembol": "TUR",
+  "ad": "TUR",
+  "degisim": -5.25,
+  "fiyat": 27.455,
+  "esik": 4.0
+ },
+ {
+  "gun_tarihi": "2026-12-16",
+  "zaman": "16.12.2026 20:38",
   "grup": "tema_etf",
   "sembol": "ARTY",
   "ad": "ARTY",
-  "degisim": -12.68,
-  "fiyat": 50.68,
+  "degisim": -12.54,
+  "fiyat": 50.76,
   "esik": 5.0
  }
 ]
