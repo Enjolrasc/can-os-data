@@ -1,10 +1,12 @@
   Yahoo oturumu açılamadı: HTTP Error 429: Too Many Requests
 Yahoo oturumu: yok (yedek kaynaklar kullanılacak)
-UYARI: yalnızca 8/214 sembol alınabildi; latest.json güncellenmedi.
+UYARI: yalnızca 6/214 sembol alınabildi; latest.json güncellenmedi.
   ! USDTRY=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
   ! EURTRY=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
   ! GBPTRY=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
+  ! CHFTRY=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
   ! JPYTRY=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
+  ! EURUSD=X: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
   ! DX-Y.NYB: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out
   ! GC=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
   ! SI=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
@@ -15,7 +17,7 @@ UYARI: yalnızca 8/214 sembol alınabildi; latest.json güncellenmedi.
   ! NG=F: The read operation timed out | nasdaq: The read operation timed out
   ! HG=F: The read operation timed out | nasdaq: The read operation timed out
   ! ZW=F: The read operation timed out | nasdaq: The read operation timed out
-  ! ZC=F: The read operation timed out
+  ! ZC=F: The read operation timed out | nasdaq: The read operation timed out
   ! ZS=F: The read operation timed out
   ! SB=F: The read operation timed out
   ! ^GSPC: The read operation timed out
@@ -39,8 +41,6 @@ UYARI: yalnızca 8/214 sembol alınabildi; latest.json güncellenmedi.
   ! CRH: stooq: boş veri
   ! ORCL: stooq: boş veri
   ! EWY: stooq: boş veri
-  ! EPU: stooq: boş veri
-  ! EWP: stooq: boş veri
 Traceback (most recent call last):
   File "/home/runner/work/can-os-data/can-os-data/us_market.py", line 309, in <module>
     main()
