@@ -1,24 +1,24 @@
   Yahoo oturumu açılamadı: HTTP Error 429: Too Many Requests
 Yahoo oturumu: yok (yedek kaynaklar kullanılacak)
 UYARI: yalnızca 13/214 sembol alınabildi; latest.json güncellenmedi.
-  ! GC=F: yahoo: HTTP Error 429: Too Many Requests | HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! SI=F: yahoo: HTTP Error 429: Too Many Requests | HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! PL=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! PA=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! BZ=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! CL=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! NG=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! HG=F: HTTP Error 403: Forbidden | nasdaq: HTTP Error 403: Forbidden
-  ! ZW=F: HTTP Error 403: Forbidden
-  ! ZC=F: HTTP Error 403: Forbidden
-  ! ZS=F: HTTP Error 403: Forbidden
-  ! SB=F: HTTP Error 403: Forbidden
-  ! ^GSPC: HTTP Error 403: Forbidden
-  ! ^IXIC: HTTP Error 403: Forbidden
-  ! ^NDX: HTTP Error 403: Forbidden
-  ! ^RUT: HTTP Error 403: Forbidden
-  ! ^DJI: HTTP Error 403: Forbidden
-  ! ^VIX: HTTP Error 403: Forbidden
+  ! GC=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
+  ! SI=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
+  ! PL=F: The read operation timed out | nasdaq: The read operation timed out
+  ! PA=F: The read operation timed out | nasdaq: The read operation timed out
+  ! BZ=F: The read operation timed out | nasdaq: The read operation timed out
+  ! CL=F: The read operation timed out | nasdaq: The read operation timed out
+  ! NG=F: The read operation timed out | nasdaq: The read operation timed out
+  ! HG=F: The read operation timed out | nasdaq: The read operation timed out
+  ! ZW=F: The read operation timed out | nasdaq: The read operation timed out
+  ! ZC=F: The read operation timed out | nasdaq: The read operation timed out
+  ! ZS=F: The read operation timed out
+  ! SB=F: The read operation timed out
+  ! ^GSPC: The read operation timed out
+  ! ^IXIC: The read operation timed out
+  ! ^NDX: The read operation timed out
+  ! ^RUT: The read operation timed out
+  ! ^DJI: The read operation timed out
+  ! ^VIX: The read operation timed out
   ! SOFI: stooq: boş veri
   ! SMR: stooq: boş veri
   ! PG: stooq: boş veri
@@ -42,32 +42,50 @@ UYARI: yalnızca 13/214 sembol alınabildi; latest.json güncellenmedi.
   ! VNAM: stooq: boş veri
   ! ECH: stooq: boş veri
 Traceback (most recent call last):
-  File "C:\Users\Can\can-os-collector\repo\us_market.py", line 309, in <module>
+  File "/home/runner/work/can-os-data/can-os-data/us_market.py", line 309, in <module>
     main()
-  File "C:\Users\Can\can-os-collector\repo\us_market.py", line 215, in main
+  File "/home/runner/work/can-os-data/can-os-data/us_market.py", line 215, in main
     sc = screener()
          ^^^^^^^^^^
-  File "C:\Users\Can\can-os-collector\repo\us_market.py", line 77, in screener
+  File "/home/runner/work/can-os-data/can-os-data/us_market.py", line 77, in screener
     raw = json.loads(get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true", timeout=40))
                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\can-os-collector\repo\us_market.py", line 44, in get
+  File "/home/runner/work/can-os-data/can-os-data/us_market.py", line 44, in get
     with urlopen(Request(url, headers=HDR), timeout=timeout) as r:
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
     return opener.open(url, data, timeout)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
     result = func(*args)
              ^^^^^^^^^^^
-  File "C:\Users\Can\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 403: Forbidden
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
