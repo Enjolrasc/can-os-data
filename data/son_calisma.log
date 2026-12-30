@@ -3,7 +3,7 @@ Yahoo oturumu: yok (yedek kaynaklar kullanılacak)
 UYARI: yalnızca 13/214 sembol alınabildi; latest.json güncellenmedi.
   ! GC=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
   ! SI=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
-  ! PL=F: The read operation timed out | nasdaq: The read operation timed out
+  ! PL=F: yahoo: HTTP Error 429: Too Many Requests | The read operation timed out | nasdaq: The read operation timed out
   ! PA=F: The read operation timed out | nasdaq: The read operation timed out
   ! BZ=F: The read operation timed out | nasdaq: The read operation timed out
   ! CL=F: The read operation timed out | nasdaq: The read operation timed out
