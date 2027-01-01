@@ -10,7 +10,7 @@ UYARI: yalnızca 13/214 sembol alınabildi; latest.json güncellenmedi.
   ! NG=F: The read operation timed out | nasdaq: The read operation timed out
   ! HG=F: The read operation timed out | nasdaq: The read operation timed out
   ! ZW=F: The read operation timed out | nasdaq: The read operation timed out
-  ! ZC=F: The read operation timed out
+  ! ZC=F: The read operation timed out | nasdaq: The read operation timed out
   ! ZS=F: The read operation timed out
   ! SB=F: The read operation timed out
   ! ^GSPC: The read operation timed out
